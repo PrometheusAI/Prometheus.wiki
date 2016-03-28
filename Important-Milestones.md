@@ -1,4 +1,3 @@
-# Important Milestones
 |          Name         | Version |  Status   |
 | --------------------- | :-----: | :-------: |
 | [Functions](#functions) | 0.0.0_1 | Completed |
@@ -12,4 +11,9 @@ A basic framework for functions was implemented, allowing for an easy addition t
 
 ### Function Execution
 ###### 0.0.1_0
-Functions can now be executed by calling the string of functions, complete with their parameters.
+Functions can now be executed by calling the string of functions, complete with their parameters.  
+
+
+### Nested Function Execution
+###### 0.0.1_1
+Functions can now be used as parameters for other functions.
